@@ -36,11 +36,6 @@ Local Docker environment simulating:
 - **Webhook Service**: HMAC signature verification
 - **OAuth2 Server**: PKCE flow implementation
 
-### 🧪 Comprehensive Testing
-- Jest unit tests for all SDK components
-- Newman integration for Postman collection testing
-- GitHub Actions CI pipeline
-
 ## 📦 Quick Start
 
 ### 🎬 Interactive Demo
@@ -78,27 +73,6 @@ npm run docker:up
 
 # Generate OpenAPI spec  
 npm run generate:openapi
-```
-
-## 🏗 Project Structure
-
-```
-docless-api-agent-demo/
-├── openapi.yaml              # Generated OpenAPI 3.1 spec
-├── sdk/                      # TypeScript SDK
-│   ├── index.ts             # Main client
-│   ├── paginator.ts         # Pagination logic
-│   ├── types.ts             # TypeScript definitions
-│   └── retry.ts             # Retry mechanisms
-├── postman_collection.json   # Postman collection
-├── evidence.md              # API behavior documentation
-├── mock-lab/                # Docker mock services
-│   ├── docker-compose.yml
-│   ├── express-webhook.js
-│   ├── oauth2-server.js
-│   └── idempotency-demo.js
-├── tests/                   # Test suites
-└── README.md
 ```
 
 ## 🔧 Configuration
